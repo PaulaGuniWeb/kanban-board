@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+.board {
+  display: flex;
+  gap: 10px;
+}
+
+.column {
+  background: #f4f4f4;
+  padding: 10px;
+  border-radius: 5px;
+  width: 30%;
+}
+
+.column h2 {
+  text-align: center;
+}
+
+.task-list {
+  min-height: 200px;
+}
+
+.task {
+  background: white;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 3px;
+  cursor: grab;
+}
+
+.task.dragging {
+  opacity: 0.5;
+}
+
+.task-list.over {
+  background: #e0e0e0;
+}
+
+.add-task {
+  margin-top: 20px;
+}
+
+#new-task-input {
+  width: 200px;
+  padding: 5px;
+}
+
+#new-task-status {
+  padding: 5px;
+}
+
+#add-task-button {
+  padding: 5px 10px;
+}
